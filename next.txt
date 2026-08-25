@@ -1,0 +1,9 @@
+24 August - Worked on scaffold and learned how to create custom shaders
+            that move with uniforms that values retrieved from functions
+          - Added a written shader to modulate with audio data (to work on next)
+          - Remember: Difference between bookofshaders editor and moderngl is FragColor for Python 
+            and vec4 gl_FragColor for bookofshaders.
+          - Uniform variables have to be used when declared on top of the shader or frag code  
+25 August - 1980x1080 60 fps couldnt be rendered so i reduced it to 1680x1080 and it's rendering but it takes a long time
+            so now i should work on getting a resolution that doesn't take too long to render but it should also retain the quality
+            without being too expensive on my laptop. 

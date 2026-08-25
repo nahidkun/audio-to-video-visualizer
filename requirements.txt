@@ -1,0 +1,18 @@
+librosa # audio processing and audio deta retrieval
+numpy  # to wrok with array of data
+scipy # for complex calculations just in case
+soundfile # read and write into audio files
+pydub  # high level audio manipulation (cutting, slicing...)
+pygame #playing sound
+aubio # get bpm
+
+opencv-python # helps creating the frames based on audio details like frequency, amplitude ... 
+moviepy # video editing
+Pillow # image manipulation
+
+PyQt6 # for interface or GUI
+pyside6 
+
+matplotlib # to test if audio is being retrieved correctly
+moderngl
+moderngl-window
